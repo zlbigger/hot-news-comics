@@ -1,0 +1,37 @@
+{
+  "name": "hot-news-comics",
+  "version": "0.1.0",
+  "description": "默认中文直出热点新闻漫画、社媒梗图、画面文案和图像生成方案。",
+  "author": {
+    "name": "zlbigger",
+    "url": "https://zlbigger.com"
+  },
+  "homepage": "https://github.com/zlbigger/hot-news-comics",
+  "license": "MIT",
+  "keywords": [
+    "codex-plugin",
+    "codex-skill",
+    "hot-news",
+    "news-comics",
+    "meme",
+    "chinese"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "热点漫画工厂",
+    "shortDescription": "默认中文直出热点新闻漫画与社媒梗图。",
+    "longDescription": "热点漫画工厂会默认用中文把社会新闻、体育赛事、娱乐热搜、科技产品、财经消费和城市生活话题改写成社媒竖版漫画创意，并要求标题、气泡、字幕和标牌直接以中文出现在成图中。它会优先把真实事件转成一个清楚的视觉隐喻，并对灾难、案件、未成年人和未核实传闻保持公共提醒或中性表达。",
+    "developerName": "zlbigger",
+    "category": "Creative",
+    "capabilities": [
+      "Generate",
+      "Creative"
+    ],
+    "websiteURL": "https://github.com/zlbigger/hot-news-comics",
+    "defaultPrompt": [
+      "使用 $hot-news-comics 把今天这个热点做成中文社媒漫画。",
+      "用中文给这条社会新闻画一张公共提醒梗图。",
+      "根据这组热门事件分别生成对应的中文新闻漫画。"
+    ]
+  }
+}

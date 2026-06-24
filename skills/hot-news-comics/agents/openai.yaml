@@ -1,0 +1,4 @@
+interface:
+  display_name: "热点漫画工厂"
+  short_description: "默认中文直出热点新闻漫画社媒梗图画面文案和生成提示词"
+  default_prompt: "使用 $hot-news-comics 把今天这个热点做成中文社媒漫画。"
